@@ -18,7 +18,7 @@
 <link rel="icon" href="icon-192.png?v=92b01da4">
 <link rel="apple-touch-icon" href="icon-180.png?v=483e9b34">
 <link rel="manifest" href="manifest.webmanifest?v=3249672a">
-<link rel="preload" as="script" href="app.js?v=83185f8a">
+<link rel="preload" as="script" href="app.js?v=1e0befe1">
 <link rel="preload" as="fetch" crossorigin href="packs/maru.bin?v=2eb5b383">
 <link rel="preload" as="fetch" crossorigin href="packs/dolls.bin?v=4060e7f1">
 <link rel="preload" as="fetch" crossorigin href="packs/desk.bin?v=dbde3970">
@@ -49,7 +49,7 @@ button:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
 
 /* top line */
 .top{position:absolute;left:var(--sl);right:var(--sr);top:var(--st);display:flex;justify-content:space-between;align-items:flex-start;padding:18px 22px;pointer-events:none!important;transition:opacity .4s}
-.top>*{pointer-events:auto}
+.top button{pointer-events:auto}
 .plate{font:25px/1 kid;color:var(--ink);background:var(--paper);border:3px solid var(--blue);border-radius:7px;padding:9px 18px 8px;margin:3px;box-shadow:0 3px 12px rgba(0,0,0,.35);transform:rotate(-1.2deg)}
 .plate:empty{display:none}
 .menu{display:flex;gap:4px;margin-left:auto}
@@ -94,8 +94,7 @@ button:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
 .talk{--lh:42px;position:relative;cursor:pointer;min-height:148px;padding:29px 42px 26px;background:repeating-linear-gradient(transparent 0 calc(var(--lh) - 2px),var(--rule) calc(var(--lh) - 2px) var(--lh)) 0 27px/100% 100% no-repeat,linear-gradient(90deg,transparent 0 21px,rgba(207,57,43,.32) 21px 23px,transparent 23px),linear-gradient(#fbf6e7,#f1e8d0);border-radius:3px 9px 4px 8px;box-shadow:0 10px 34px rgba(0,0,0,.42),0 1px 0 #fff inset}
 @keyframes rise{from{opacity:0;transform:translate(-50%,14px)}}
 .name{position:absolute;bottom:calc(100% - 13px);font:23px/1 kid;color:#fffaf0;padding:8px 17px 8px;border-radius:5px;box-shadow:0 2px 8px rgba(0,0,0,.32);z-index:2}
-.talkwrap{position:absolute;inset:0;pointer-events:none!important}
-.talkwrap>*{pointer-events:auto}
+.talkwrap{position:absolute;inset:0;cursor:pointer;touch-action:none}
 .name.him{background:var(--blue);left:44px;transform:rotate(-1.5deg)}
 .name.her{background:var(--red);right:44px;transform:rotate(1.2deg)}
 .name.kid{background:#e3a51c;left:50%;margin-left:-40px}
@@ -219,6 +218,6 @@ button:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
 <div id="ui"></div>
 <div class="load"><svg viewBox="0 0 160 90" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="100" d="M12 62 30 18 40 66 58 16 68 68 88 16 98 66 116 18 126 64 148 24" stroke="#e0452f" stroke-width="13"/></svg><span>크레파스를 찾는 중<small>첫 실행 몇 초 소요</small></span></div>
 <script>PACKS={"desk":"packs/desk.bin?v=dbde3970","dolls":"packs/dolls.bin?v=4060e7f1","maru":"packs/maru.bin?v=2eb5b383"}</script>
-<script src="app.js?v=83185f8a"></script>
+<script src="app.js?v=1e0befe1"></script>
 </body>
 </html>
